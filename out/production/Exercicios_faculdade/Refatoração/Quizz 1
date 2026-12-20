@@ -1,0 +1,6 @@
+1: Rename/Extract Variable -> Expressão (ou condição) complexa/difícil de ler vira uma variável com nome claro.
+2: Extract Method -> Método que faz muitas coisas.
+3: Replace Magic Number -> Da nome a um número flutuante ou cria uma CONSTANTE.
+4: Guard Clauses -> Reduzir IF's aninhados (retornos/lançamentos antecipados para casos de borda, deixando o caminho principal plano).
+5: Extract Class -> Classe que faz muitas coisas.
+6: Remove Duplicate Code -> Remove código duplicado.

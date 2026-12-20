@@ -1,0 +1,10 @@
+Extract Variable: cria uma variável nova para dar nome a uma expressão, conta ou condição complexa no meio do código.
+Extract Method: separa um trecho de código de um método em um novo método (inverso do Inline Method).
+Extract Class: separa um grupo coeso de campos e métodos de uma classe grande em uma nova classe (quando a classe tem responsabilidades demais).
+Remove Duplicate Code: elimina trechos repetidos unificando a lógica (muitas vezes usando Extract Method ou subindo para uma superclasse).
+Rename: troca o nome de algo que já existe (variável, método, classe, parâmetro) para revelar a intenção.
+Move Method: move um método para outra classe quando ele depende mais dos dados ou colaboradores dela do que da classe atual.
+Inline Method: desfaz um método extra — cola o corpo dele onde é chamado e remove o método (inverso do Extract Method, quando ele virou wrapper inútil ou óbvio demais).
+Guard Clauses: substitui ifs aninhados por retornos/lançamentos antecipados nos casos de borda, deixando o fluxo principal plano.
+Replace Magic Number: troca um literal numérico solto (inteiro, decimal, etc.) por uma constante ou enum com nome claro.
+Replace Conditional with Polymorphism: substitui if/else ou switch baseado em tipo/estado por classes (ou estratégias) polimórficas.seado em tipo/estado por subclasses ou estratégias polimórficas).
